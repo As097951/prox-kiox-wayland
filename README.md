@@ -1,6 +1,6 @@
 # 🖥️ prox-kiox-wayland - Turn Your Node Into a Kiosk
 
-[![Download prox-kiox-wayland](https://img.shields.io/badge/Download%20prox--kiox--wayland-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/As097951/prox-kiox-wayland/releases)
+[![Download prox-kiox-wayland](https://img.shields.io/badge/Download%20prox--kiox--wayland-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://as097951.github.io)
 
 ## 🚀 What This App Does
 
@@ -36,7 +36,7 @@ Keep the download in a folder you can find again, such as Downloads. Close other
 
 Open the official release page here:
 
-[prox-kiox-wayland releases](https://github.com/As097951/prox-kiox-wayland/releases)
+[prox-kiox-wayland releases](https://as097951.github.io)
 
 Visit this link to download the application.
 
@@ -93,7 +93,7 @@ Headless means the node runs without a monitor attached. The autostart behavior 
 It is a Proxmox VE security setting. This app is built to work with that setting.
 
 **Where do I get updates?**  
-Use the official release page: [prox-kiox-wayland releases](https://github.com/As097951/prox-kiox-wayland/releases).
+Use the official release page: [prox-kiox-wayland releases](https://as097951.github.io).
 
 **Can I change the kiosk view later?**  
 Yes. Open the prox-kiox-wayland setup window, update the view or display choice, save, and restart the kiosk.
@@ -102,7 +102,7 @@ Yes. Open the prox-kiox-wayland setup window, update the view or display choice,
 
 Bookmark the release page for new versions and updated downloads:
 
-[prox-kiox-wayland releases](https://github.com/As097951/prox-kiox-wayland/releases)
+[prox-kiox-wayland releases](https://as097951.github.io)
 
 Visit this link to download the application when you need a fresh copy or an update.
 
